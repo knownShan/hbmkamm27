@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fff7fa">
+  <meta name="description" content="A little birthday world made just for Allyna Mae.">
+  <title>23 Looks Beautiful on You — Allyna Mae</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <section class="welcome-gate" id="welcomeGate" aria-label="Birthday welcome">
+    <div class="gate-particles" aria-hidden="true"><span>✦</span><span>♡</span><span>✧</span><span>✳</span><span>♡</span><span>✦</span></div>
+    <div class="gate-content">
+      <p class="eyebrow">A little celebration, and gift, made just for you</p>
+      <div class="gate-number">23</div>
+      <p class="gate-name">Allyna Mae</p>
+      <p class="gate-caption">A new chapter. A thousand reasons to smile.</p>
+      <button class="primary-button gate-enter" id="enterBirthday" type="button">Enter My Birthday<span>✦</span></button>
+      <p class="gate-footnote">Enjoy the little scroll, my baby ♡</p>
+    </div>
+  </section>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <header class="site-header">
+    <a class="wordmark" href="#home" aria-label="Back to beginning"><span class="wordmark-mark">♡</span> a little world <span class="wordmark-dot">.</span></a>
+    <nav class="chapter-nav" aria-label="Chapter navigation">
+      <a href="#home" class="nav-link active" data-nav="home">Start</a>
+      <a href="#little-things" class="nav-link" data-nav="little-things">The little things</a>
+      <a href="#memories" class="nav-link" data-nav="memories">Memories</a>
+      <a href="#wish" class="nav-link" data-nav="wish">Make a wish</a>
+      <a href="#letter" class="nav-link" data-nav="letter">A letter</a>
+    </nav>
+    <div class="audio-controls" id="volumeWrap">
+      <button class="sound-toggle" id="soundToggle" type="button" aria-pressed="false"><span class="sound-icon">♫</span><span class="sound-label">Music off</span></button>
+      <div class="volume-popover"><label for="volumeSlider">VOLUME</label><input id="volumeSlider" type="range" min="0" max="100" value="62"><button id="muteButton" type="button" aria-pressed="false">Mute</button></div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero chapter" id="home" data-chapter="01">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span> A celebration of you · made with love</p>
+        <p class="hero-kicker">For the girl who makes my world</p>
+        <h1>23 looks<br><em>beautiful</em> on you<span class="period">.</span></h1>
+        <p class="hero-subtitle">Happy birthday, <strong>Ally My Baby.</strong><br>Take time to explore the little world I made for you, Mahal. Sure you'll be surpised and be happy to this cute little world hehe.</p>
+        <a class="primary-button" href="#little-things">Step inside <span>↗</span></a>
+        <div class="hero-footnote"><span class="tiny-star">✳</span> Chapter one of a new year around the sun</div>
+      </div>
+      <div class="hero-art" aria-label="Decorative birthday composition">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="hero-number">23</div>
+        <div class="hero-sticker sticker-top">your day<br>your way</div>
+        <div class="hero-sticker sticker-bottom">I always<br><span>love ♡</span> you</div>
+        <div class="hero-photo-frame">
+          <img id="heroPhoto" alt="A favorite photo of Allyna Mae">
+          <div class="photo-fallback"><span>AM</span><small>your favorite<br>kind of beautiful</small></div>
+        </div>
+        <span class="sparkle sparkle-a">✦</span><span class="sparkle sparkle-b">✧</span><span class="sparkle sparkle-c">✳</span>
+        <span class="floating-heart">♥</span>
+        <button class="discovery-object object-heart" data-object="heart" type="button" aria-label="A little heart surprise">♥</button>
+        <button class="discovery-object object-rose" data-object="rose" type="button" aria-label="A rose surprise">✿</button>
+        <button class="discovery-object object-star" data-object="star" type="button" aria-label="A star surprise">✦</button>
+        <button class="discovery-object object-gift" data-object="gift" type="button" aria-label="A little gift surprise">🎁</button>
+        <button class="discovery-object object-balloon" data-object="balloon" type="button" aria-label="A balloon surprise">🎈</button>
+      </div>
+      <div class="hero-bottom"><span>SCROLL TO EXPLORE</span><span class="scroll-line"></span><span>01 / 06</span></div>
+    </section>
+
+    <section class="chapter intro-chapter" id="little-things" data-chapter="02">
+      <div class="section-heading">
+        <p class="eyebrow">02 — The little things</p>
+        <h2>It's the little things<br>that make you <em>you.</em></h2>
+        <p class="section-intro">Some things deserve to be said out loud. Tap each note and let me remind you.</p>
+      </div>
+      <div class="things-layout">
+        <div class="things-aside"><span class="big-asterisk">✳</span><p>A few of my<br><em>favorite things</em><br>about you.</p><span class="aside-caption">A note for my favorite person</span></div>
+        <div class="things-grid" id="thingsGrid"></div>
+      </div>
+    </section>
+
+    <section class="chapter memories-chapter" id="memories" data-chapter="03">
+      <div class="memories-top">
+        <div><p class="eyebrow">03 — Little moments, big feelings</p><h2>Our kind of<br><em>forever.</em></h2></div>
+        <p class="memories-intro">A few frames from the story we're still writing. Every picture holds a little piece of my heart.</p>
+      </div>
+      <div class="memory-gallery" id="memoryGallery"></div>
+      <div class="gallery-note"><span>♡</span> The best memories are the ones still waiting to happen.</div>
+    </section>
+
+    <section class="chapter wish-chapter" id="wish" data-chapter="04">
+      <div class="wish-decoration decor-left">✳</div><div class="wish-decoration decor-right">✧</div>
+      <div class="wish-content">
+        <p class="eyebrow">04 — A little birthday magic</p>
+        <h2>Close your eyes.<br><em>Make a wish.</em></h2>
+        <p class="wish-copy">Twenty-three candles for twenty-three new chances to grow, laugh, explore, and become everything you're meant to be.</p>
+        <div class="cake-scene">
+          <div class="cake-glow"></div>
+          <div class="candles" id="candles" aria-label="23 birthday candles"></div>
+          <div class="cake-top"></div><div class="cake-middle"></div><div class="cake-bottom"></div>
+          <div class="cake-plate"></div>
+          <div class="cake-heart">♡</div>
+        </div>
+        <button class="primary-button wish-button" id="wishButton" type="button">Make your wish <span>✦</span></button>
+        <p class="wish-result" id="wishResult" aria-live="polite">Take your time. This moment is yours.</p>
+      </div>
+    </section>
+
+    <section class="chapter letter-chapter" id="letter" data-chapter="05">
+      <div class="letter-side">
+        <p class="eyebrow">05 — Words I want you to keep</p>
+        <h2>To my<br><em>Allyna Baby,</em></h2>
+        <p class="letter-side-note">A little reminder, today and on all the ordinary days after.</p>
+        <div class="letter-seal">I<br><span>Love</span>You<br>♡</div>
+      </div>
+      <article class="letter-paper">
+        <div class="paper-topline"><span>A LETTER FOR YOU</span><span>23 · ♡</span></div>
+        <div class="letter-body" id="letterBody"></div>
+        <p class="letter-signoff">I Love you palagi, <span>♡</span></p>
+        <button class="text-button replay-letter" id="replayLetter" type="button">You can read it again, Mahal ko ↻</button>
+      </article>
+    </section>
+
+    <section class="chapter finale-chapter" id="finale" data-chapter="06">
+      <div class="finale-stars">✦　✧　✳　✧　✦</div>
+      <p class="eyebrow">06 — And this is only the beginning</p>
+      <div class="finale-number">23</div>
+      <h2>Happy birthday,<br><em>Mahal Ko.</em></h2>
+      <p class="finale-name">Allyna Mae Maravilla</p>
+      <p class="finale-message">May this year be gentle with you, generous to your dreams, and full of reasons to smile. I'm so lucky to be part of your story. Here's to more chapters together.</p>
+      <div class="finale-photo-wrap"><img id="finalPhoto" alt="A favorite photo together"><div class="final-photo-fallback">our next favorite memory<br>is still ahead ♡</div></div>
+      <p class="finale-signature">Together with you, Forever. <span>♥</span></p>
+      <button class="primary-button finale-surprise-button" id="oneMoreSurprise" type="button">One More Surprise <span>✦</span></button>
+      <p class="hidden-final-message" id="hiddenFinalMessage" hidden>Out of all the beautiful things life has given me, I'm happiest that I get to celebrate another year of your life with you. Happy 23rd Birthday, Allyna Mae. I love you always. ❤️</p>
+      <a class="back-to-top" href="#home">Back to the beginning ↑</a>
+      <div class="finale-footer">MADE ESPECIALLY FOR YOU · 23 AND SO LOVED</div>
+    </section>
+  </main>
+
+  <div class="chapter-progress"><span id="progressFill"></span></div>
+  <div class="image-modal" id="imageModal" role="dialog" aria-modal="true" aria-label="Memory photo">
+    <button class="modal-close" id="modalClose" aria-label="Close photo">×</button>
+    <button class="modal-arrow modal-prev" id="modalPrev" aria-label="Previous photo">‹</button>
+    <figure><img id="modalImage" alt=""><figcaption id="modalCaption"></figcaption><p class="modal-note" id="modalNote"></p></figure>
+    <button class="modal-arrow modal-next" id="modalNext" aria-label="Next photo">›</button>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
